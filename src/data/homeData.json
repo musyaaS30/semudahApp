@@ -38,7 +38,7 @@
     {
       "name": "Kipas Custom",
       "price": "10.000",
-      "img": "https://images.unsplash.com/photo-1625225233840-695456021cde?w=400&q=80",
+      "img": "src/assets/semudah/Kipas Semudah.png",
       "cat": "Merchandise"
     }
   ],
