@@ -1,0 +1,82 @@
+{
+  "services": [
+    {
+      "icon": "TrendingUpIcon",
+      "title": "Harga Terjangkau",
+      "desc": "Dapatkan produk berkualitas premium dengan harga yang ramah di kantong untuk semua kalangan"
+    },
+    {
+      "icon": "UsersIcon",
+      "title": "Tim Profesional",
+      "desc": "Didukung oleh tim berpengalaman dari jurusan RPL yang siap membantu kebutuhan digital Anda"
+    },
+    {
+      "icon": "ShieldCheckIcon",
+      "title": "Garansi Kualitas",
+      "desc": "Setiap produk dan layanan dijamin kualitasnya dengan proses yang transparan dan terpercaya"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mug Custom",
+      "price": "35.000",
+      "img": "src/assets/semudah/Mock up gelas.jpg",
+      "cat": "Merchandise"
+    },
+    {
+      "name": "Tote Bag",
+      "price": "25.000",
+      "img": "src/assets/semudah/Mock up totebag.jpeg",
+      "cat": "Merchandise"
+    },
+    {
+      "name": "Gantungan Kunci",
+      "price": "15.000",
+      "img": "src/assets/semudah/Mockup KeyChain.png",
+      "cat": "Merchandise"
+    },
+    {
+      "name": "Kipas Custom",
+      "price": "10.000",
+      "img": "https://images.unsplash.com/photo-1625225233840-695456021cde?w=400&q=80",
+      "cat": "Merchandise"
+    }
+  ],
+  "serviceItems": [
+    {
+      "name": "Print Dokumen",
+      "price": "500/lembar",
+      "img": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=400&q=80",
+      "desc": "Layanan printing dokumen hitam putih dan berwarna"
+    },
+    {
+      "name": "Fotokopi",
+      "price": "300/lembar",
+      "img": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&q=80",
+      "desc": "Layanan fotokopi cepat dengan hasil berkualitas"
+    },
+    {
+      "name": "IT Service",
+      "price": "Konsultasi",
+      "img": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80",
+      "desc": "Service komputer, laptop, dan perangkat IT"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "M. Nazriel Ghozali",
+      "role": "Siswa",
+      "text": "Pelayanan cepat dan hasil print berkualitas. Harga juga sangat terjangkau untuk Siswa kayak kita"
+    },
+    {
+      "name": "Melyanah",
+      "role": "Guru",
+      "text": "Mug custom untuk kenang-kenangan guru sangat bagus. Tim SEMUDAH sangat membantu!"
+    },
+    {
+      "name": "Budi Santoso",
+      "role": "Pengusaha",
+      "text": "IT service mereka sangat profesional. Laptop saya kembali normal dalam waktu singkat."
+    }
+  ]
+}
