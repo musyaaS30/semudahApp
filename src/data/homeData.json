@@ -20,25 +20,25 @@
     {
       "name": "Mug Custom",
       "price": "35.000",
-      "img": "public/assets/semudah/Mock-up-gelas.jpg",
+      "img": "./assets/semudah/Mock-up-gelas.jpg",
       "cat": "Merchandise"
     },
     {
       "name": "Tote Bag",
       "price": "25.000",
-      "img": "public/assets/semudah/Mock-up-totebag.jpeg",
+      "img": "./assets/semudah/Mock-up-totebag.jpeg",
       "cat": "Merchandise"
     },
     {
       "name": "Gantungan Kunci",
       "price": "15.000",
-      "img": "public/assets/semudah/Mock-up-KeyChain.png",
+      "img": "./assets/semudah/Mock-up-KeyChain.png",
       "cat": "Merchandise"
     },
     {
       "name": "Kipas Custom",
       "price": "10.000",
-      "img": "public/assets/semudah/Kipas-Semudah.png",
+      "img": "./assets/semudah/Kipas-Semudah.png",
       "cat": "Merchandise"
     }
   ],
