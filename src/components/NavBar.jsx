@@ -31,7 +31,7 @@ const NavBar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <img src="public/assets/semudah/SEMUDAH-LOGO-3.png" alt="" className='w-40'/>
+            <img src="./assets/semudah/SEMUDAH-LOGO-3.png" alt="" className='w-40'/>
           </Link>
 
           {/* Desktop Menu */}
