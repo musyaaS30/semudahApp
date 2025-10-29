@@ -1,0 +1,110 @@
+# Menentukan tahapan pipeline
+stages:
+  - build
+  - deploy
+
+# Variabel global yang dipakai di semua job
+variables:
+  # Nama container di server (dibuat unik berdasarkan nama project)
+  CONTAINER_NAME: ${CI_PROJECT_PATH_SLUG}
+  # Nama image di registry (contoh: registry.gitlab.com/username/nama-projek)
+  IMAGE_NAME: ${CI_REGISTRY}/${CI_PROJECT_PATH}
+  # Mengaktifkan buildkit untuk build Docker yang lebih cepat
+  DOCKER_BUILDKIT: 1
+
+# ================= BUILD STAGE =================
+build:
+  stage: build
+  image: docker:24-cli
+  services:
+    - docker:24-dind
+  variables:
+    # Variabel khusus untuk DIND (Docker-in-Docker)
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_TLS_CERTDIR: ""
+    DOCKER_DRIVER: overlay2
+  before_script:
+    - docker info
+    - echo "🔐 Login to GitLab Container Registry..."
+    - docker login ${CI_REGISTRY} -u ${CI_REGISTRY_USER} -p ${CI_REGISTRY_PASSWORD}
+    # Membuat TAG yang unik dan aman untuk nama image
+    # (Format: nama-branch_commit-sha-pendek)
+    - export TAG=$(echo ${CI_COMMIT_REF_NAME} | tr -c 'a-zA-Z0-9_.-' '-' | sed 's/-$//')_${CI_COMMIT_SHORT_SHA}
+  script:
+    - echo "🏷️  Building React app image with tag ${TAG}"
+    # Build Dockerfile. Ini akan menjalankan multi-stage build (npm build -> nginx)
+    - docker build --build-arg BUILDKIT_INLINE_CACHE=1 -t ${IMAGE_NAME}:${TAG} .
+    
+    - echo "📤 Pushing image ${IMAGE_NAME}:${TAG} to registry..."
+    - docker push ${IMAGE_NAME}:${TAG}
+    
+    - echo "🏷️  Tagging as latest..."
+    - docker tag ${IMAGE_NAME}:${TAG} ${IMAGE_NAME}:latest
+    - docker push ${IMAGE_NAME}:latest
+    
+    - echo "✅ Build and push success!"
+  after_script:
+    - docker logout ${CI_REGISTRY}
+  only: # Hanya jalankan di branch 'main' atau saat bikin 'tags'
+    - main
+    - tags
+
+# ================= DEPLOY STAGE =================
+deploy:
+  stage: deploy
+  image: alpine:latest
+  variables:
+    # 👇 INI DIA BRO, PORT-NYA UDAH DIGANTI
+    HOST_PORT: 8006
+  before_script:
+    - echo "📦 Preparing deployment..."
+    # 1. Install SSH client di dalam image alpine
+    - apk add --no-cache openssh-client
+    # 2. Setup SSH Agent
+    - eval $(ssh-agent -s)
+    # 3. Masukkan Private Key (dari CI/CD Variables GitLab) ke agent
+    - echo "$PVE_SSH_PRIVATE_KEY_PRD" | tr -d '\r' | ssh-add -
+    # 4. Buat folder .ssh
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    # 5. Scan & tambahkan host server ke known_hosts (biar gak ada prompt yes/no)
+    - ssh-keyscan -H $PVE_IP_PRD >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+    # 6. Buat ulang TAG yang SAMA PERSIS dengan di job 'build'
+    - export TAG=$(echo ${CI_COMMIT_REF_NAME} | tr -c 'a-zA-Z0-9_.-' '-' | sed 's/-$//')_${CI_COMMIT_SHORT_SHA}
+    - echo "🚀 Deploying image ${IMAGE_NAME}:${TAG} to ${PVE_IP_PRD}..."
+  script:
+    # Ini adalah script yang dijalankan di server remote lu via SSH
+    - |
+      echo "🔐 Login to registry on remote server..."
+      ssh $PVE_USER@$PVE_IP_PRD "docker login ${CI_REGISTRY} -u ${CI_REGISTRY_USER} -p ${CI_REGISTRY_PASSWORD}"
+
+      echo "📥 Pulling image from registry..."
+      ssh $PVE_USER@$PVE_IP_PRD "docker pull ${IMAGE_NAME}:${TAG}"
+
+      echo "🛑 Stopping and removing old container..."
+      # Pakai variabel CONTAINER_NAME yang didefinisikan di 'variables' global
+      ssh $PVE_USER@$PVE_IP_PRD "docker stop ${CONTAINER_NAME} 2>/dev/null || true"
+      ssh $PVE_USER@$PVE_IP_PRD "docker rm ${CONTAINER_NAME} 2>/dev/null || true"
+
+      echo "🚀 Starting new container on port ${HOST_PORT}..."
+      # Perintah 'docker run' ini akan otomatis pakai HOST_PORT:80
+      # Artinya, port 8006 di server lu akan nyambung ke port 80 Nginx di container
+      ssh $PVE_USER@$PVE_IP_PRD "docker run -d \
+        --name ${CONTAINER_NAME} \
+        -p ${HOST_PORT}:80 \
+        --restart always \
+        ${IMAGE_NAME}:${TAG}"
+
+      echo "🧹 Cleaning up old images..."
+      # 'docker image prune -f' menghapus image yg 'dangling' (gak kepake)
+      ssh $PVE_USER@$PVE_IP_PRD "docker image prune -f"
+
+      echo "✅ Deploy success! Access: http://${PVE_IP_PRD}:${HOST_PORT}"
+  after_script:
+    # Logout dari registry di server remote (best practice)
+    - ssh $PVE_USER@$PVE_IP_PRD "docker logout ${CI_REGISTRY}" 2>/dev/null || true
+  only:
+    - main
+    - tags
+  when: on_success # Hanya deploy jika job 'build' sukses
