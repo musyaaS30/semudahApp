@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+.npm
+npm-debug.log*
+
+# Build output
+build
+dist
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile*
+nginx.conf
+.dockerignore
+
+# Misc
+.vscode
+.idea
+README.md
