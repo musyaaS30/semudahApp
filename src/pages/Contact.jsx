@@ -4,7 +4,7 @@ import {
   MapPinIcon,
   ClockIcon,
 } from "../components/Icons";
-
+import React from 'react';
 const Contact = () => {
   const contactInfo = [
     {

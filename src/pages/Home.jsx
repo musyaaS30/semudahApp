@@ -8,7 +8,7 @@ import {
 } from '../components/Icons';
 import Semecha3 from '../assets/semudah/semecha3.png';
 import { homeDataWithIcons } from '../data';
-
+import React from 'react';
 const Home = () => {
   const { services, products, serviceItems, testimonials } = homeDataWithIcons;
 

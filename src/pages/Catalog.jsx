@@ -1,6 +1,6 @@
 import { PhoneIcon } from '../components/Icons';
 import { homeDataWithIcons } from '../data';
-
+import React from 'react';
 const Catalog = () => {
   const { products, serviceItems } = homeDataWithIcons;
 

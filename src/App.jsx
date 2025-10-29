@@ -1,6 +1,7 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { NavBar, Footer } from './components';
-import { Home, About, Catalog, Contact } from './pages';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { NavBar, Footer } from "./components/Index";
+import { Home, About, Catalog, Contact } from "./pages/Index";
+import React from "react";
 
 function App() {
   return (

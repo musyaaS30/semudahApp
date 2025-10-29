@@ -1,3 +1,4 @@
+import React from 'react';
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { MenuIcon, XIcon } from './Icons';
@@ -30,7 +31,7 @@ const NavBar = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <img src="src/assets/semudah/SEMUDAH LOGO 3 (6).png" alt="" className='w-45'/>
+            <img src="src/assets/semudah/SEMUDAH LOGO 3 (6).png" alt="" className='w-40'/>
           </Link>
 
           {/* Desktop Menu */}

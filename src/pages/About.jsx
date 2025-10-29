@@ -3,7 +3,7 @@ import {
   SparklesIcon, 
   TrendingUpIcon 
 } from '../components/Icons';
-
+import React from 'react';
 const About = () => {
   const values = [
     { title: 'Harga Kompetitif dan Terjangkau', desc: 'Kami menawarkan harga yang sangat kompetitif tanpa mengorbankan kualitas produk dan layanan' },

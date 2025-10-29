@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { PhoneIcon, MailIcon, MapPinIcon, ClockIcon } from './Icons';
 
@@ -16,7 +17,7 @@ const Footer = () => {
           {/* About */}
           <div className="md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
-              <img src="src/assets/semudah/SEMUDAH LOGO 3 (6).png" alt="" className='w-45'/>
+              <img src="src/assets/semudah/SEMUDAH LOGO 3 (6).png" alt="" className='w-40'/>
             </div>
             <p className="text-gray-400 mb-4 leading-relaxed text-sm">
               Unit Produksi RPL SMKN 12 Jakarta menyediakan layanan profesional dalam bidang digital printing, fotokopi, merchandise custom, dan IT services dengan kualitas terbaik.
