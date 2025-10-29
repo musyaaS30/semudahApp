@@ -13,7 +13,7 @@ dist
 
 # Docker
 Dockerfile*
-nginx.conf
+# nginx.conf
 .dockerignore
 
 # Misc
