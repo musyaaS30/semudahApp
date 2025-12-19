@@ -20,43 +20,43 @@
     {
       "name": "Mug Putih",
       "price": "15.000",
-      "img": "src/assets/semudah/Mug.png",
+      "img": "./assets/semudah/Mug.png",
       "cat": "Merchandise"
     },
     {
       "name": "Mug Warna",
       "price": "25.000",
-      "img": "src/assets/semudah/Mug.png",
+      "img": "./assets/semudah/Mug.png",
       "cat": "Merchandise"
     },
     {
       "name": "Tas",
       "price": "25.000",
-      "img": "src/assets/semudah/6.png",
+      "img": "./assets/semudah/6.png",
       "cat": "Merchandise"
     },
     {
       "name": "Gantungan Kunci",
       "price": "15.000",
-      "img": "src/assets/semudah/5.png",
+      "img": "./assets/semudah/5.png",
       "cat": "Merchandise"
     },
     {
       "name": "E-Money",
       "price": "77.000",
-      "img": "src/assets/semudah/e-money.jpg",
+      "img": "./assets/semudah/e-money.jpg",
       "cat": "Merchandise"
     },
     {
       "name": "Kaos",
       "price": "120.000",
-      "img": "src/assets/semudah/10.png",
+      "img": "./assets/semudah/10.png",
       "cat": "Merchandise"
     },
     {
       "name": "Kipas",
       "price": "10.000",
-      "img": "src/assets/semudah/8.png",
+      "img": "./assets/semudah/8.png",
       "cat": "Merchandise"
     }
   ],
