@@ -18,27 +18,45 @@
   ],
   "products": [
     {
-      "name": "Mug Custom",
-      "price": "35.000",
-      "img": "./assets/semudah/Mock-up-gelas.jpg",
+      "name": "Mug Putih",
+      "price": "15.000",
+      "img": "src/assets/semudah/Mug.png",
       "cat": "Merchandise"
     },
     {
-      "name": "Tote Bag",
+      "name": "Mug Warna",
       "price": "25.000",
-      "img": "./assets/semudah/Mock-up-totebag.jpeg",
+      "img": "src/assets/semudah/Mug.png",
+      "cat": "Merchandise"
+    },
+    {
+      "name": "Tas",
+      "price": "25.000",
+      "img": "src/assets/semudah/6.png",
       "cat": "Merchandise"
     },
     {
       "name": "Gantungan Kunci",
       "price": "15.000",
-      "img": "./assets/semudah/Mock-up-KeyChain.png",
+      "img": "src/assets/semudah/5.png",
       "cat": "Merchandise"
     },
     {
-      "name": "Kipas Custom",
+      "name": "E-Money",
+      "price": "77.000",
+      "img": "src/assets/semudah/e-money.jpg",
+      "cat": "Merchandise"
+    },
+    {
+      "name": "Kaos",
+      "price": "120.000",
+      "img": "src/assets/semudah/10.png",
+      "cat": "Merchandise"
+    },
+    {
+      "name": "Kipas",
       "price": "10.000",
-      "img": "./assets/semudah/Kipas-Semudah.png",
+      "img": "src/assets/semudah/8.png",
       "cat": "Merchandise"
     }
   ],

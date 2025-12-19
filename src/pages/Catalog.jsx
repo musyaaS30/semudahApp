@@ -22,7 +22,7 @@ const Catalog = () => {
       </section>
 
       {/* Products Section */}
-      <section className="py-16 laptop-padding bg-white">
+      <section className="py-16 pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-white">
         <div className="laptop-container">
           <div className="mb-8">
             <h2 className="text-2xl font-bold mb-2 text-gray-900">Produk Merchandise</h2>
@@ -33,7 +33,7 @@ const Catalog = () => {
             {products.map((item, idx) => (
               <div 
                 key={idx}
-                className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group"
+                className="bg-white pt-4 pb-4 px-4 sm:px-3 lg:px-0 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group"
               >
                 <div className="portfolio-item relative h-56 overflow-hidden">
                   <img 
@@ -43,7 +43,7 @@ const Catalog = () => {
                   />
                   <div className="portfolio-overlay">
                     <a
-                      href="https://wa.me/6285176859718"
+                      href="https://wa.me/6285176859718?text=Halo"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="bg-white text-blue-600 px-4 py-2 rounded-xl font-semibold hover:bg-blue-50 transition-all flex items-center space-x-2 text-sm"
@@ -62,7 +62,7 @@ const Catalog = () => {
                       <div className="text-xl font-bold text-blue-600">Rp {item.price}</div>
                     </div>
                     <a
-                      href="https://wa.me/6285176859718"
+                      href="https://wa.me/6285176859718?text=Halo"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="gradient-primary text-white px-4 py-2 rounded-xl font-semibold hover:shadow-lg transition-all text-sm"
@@ -78,7 +78,7 @@ const Catalog = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-16 laptop-padding bg-gradient-to-br from-gray-50 to-blue-50">
+      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-gradient-to-br from-gray-50 to-blue-50">
         <div className="laptop-container">
           <div className="mb-8">
             <h2 className="text-2xl font-bold mb-2 text-gray-900">Layanan Jasa</h2>
@@ -89,7 +89,7 @@ const Catalog = () => {
             {serviceItems.map((item, idx) => (
               <div 
                 key={idx}
-                className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white pt-4 pb-4 px-4 sm:px-3 lg:px-0 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <div className="portfolio-item relative h-48 overflow-hidden">
                   <img 
@@ -99,7 +99,7 @@ const Catalog = () => {
                   />
                   <div className="portfolio-overlay">
                     <a
-                      href="https://wa.me/6285176859718"
+                      href="https://wa.me/6285176859718?text=Halo"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="bg-white text-blue-600 px-4 py-2 rounded-xl font-semibold hover:bg-blue-50 transition-all flex items-center space-x-2 text-sm"
@@ -115,7 +115,7 @@ const Catalog = () => {
                   <div className="flex items-center justify-between pt-3 border-t border-gray-100">
                     <div className="text-lg font-bold text-blue-600">{item.price}</div>
                     <a
-                      href="https://wa.me/6285176859718"
+                      href="https://wa.me/6285176859718?text=Halo"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="gradient-primary text-white px-4 py-2 rounded-xl font-semibold hover:shadow-lg transition-all text-sm inline-flex items-center space-x-2"
@@ -132,7 +132,7 @@ const Catalog = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="py-16 laptop-padding bg-white">
+      <section className="pt-4 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-white">
         <div className="laptop-container text-center">
           <div className="gradient-primary rounded-2xl p-8 shadow-xl">
             <h2 className="text-2xl font-bold text-white mb-3">Butuh Bantuan Memilih?</h2>
@@ -140,7 +140,7 @@ const Catalog = () => {
               Tim kami siap membantu Anda menemukan produk atau layanan yang tepat
             </p>
             <a
-              href="https://wa.me/6285176859718"
+              href="https://wa.me/6285176859718?text=Halo"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center space-x-2 bg-white text-blue-600 px-6 py-3 rounded-xl font-semibold hover:shadow-xl transition-all"

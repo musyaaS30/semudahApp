@@ -15,7 +15,7 @@ const Home = () => {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative pt-24 pb-16 laptop-padding overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50 hero-pattern">
+      <section className="relative pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-50 hero-pattern">
         <div className="laptop-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             {/* Left Content */}
@@ -94,7 +94,7 @@ const Home = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-16 laptop-padding bg-white">
+      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-white">
         <div className="laptop-container">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-semibold text-xs uppercase tracking-wider">Mengapa Memilih Kami</span>
@@ -108,7 +108,7 @@ const Home = () => {
             {services.map((item, idx) => (
               <div 
                 key={idx}
-                className="service-card bg-white rounded-xl laptop-card-padding shadow-lg hover:shadow-xl border border-gray-100"
+                className="service-card pt-4 pb-4 px-4 sm:px-3 lg:px-0 bg-white rounded-xl laptop-card-padding shadow-lg hover:shadow-xl border border-gray-100"
               >
                 <div className="w-12 h-12 rounded-xl gradient-primary flex items-center justify-center mb-4 text-white">
                   <item.icon />
@@ -132,11 +132,11 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          <div className="pt-4 pb-16 px-4 sm:px-6 lg:px-0 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
             {products.map((item, idx) => (
               <div 
                 key={idx}
-                className="group bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+                className="group pt-4 pb-4 px-4 sm:px-3 lg:px-0 bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <div className="portfolio-item relative h-48 overflow-hidden">
                   <img 
@@ -172,11 +172,11 @@ const Home = () => {
           </div>
 
           {/* Services Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid pt-4 pb-16 px-4 sm:px-6 lg:px-0 grid-cols-1 md:grid-cols-3 gap-4">
             {serviceItems.map((item, idx) => (
               <div 
                 key={idx}
-                className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-white pt-4 pb-4 px-4 sm:px-3 lg:px-0 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <div className="portfolio-item relative h-40 overflow-hidden">
                   <img 
@@ -224,7 +224,7 @@ const Home = () => {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-16 laptop-padding bg-white">
+      <section className="py-16 laptop-paddin pt-2 pb-16 px-4 sm:px-6 lg:px-0 bg-white ">
         <div className="laptop-container">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-semibold text-xs uppercase tracking-wider">Testimoni</span>
@@ -238,7 +238,7 @@ const Home = () => {
             {testimonials.map((item, idx) => (
               <div 
                 key={idx}
-                className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl laptop-card-padding shadow-lg hover:shadow-xl transition-all"
+                className="pt-4 pb-4 px-4 sm:px-3 lg:px-0 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl laptop-card-padding shadow-lg hover:shadow-xl transition-all"
               >
                 <div className="flex mb-3">
                   {[...Array(5)].map((_, i) => (
@@ -262,7 +262,7 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 laptop-padding">
+      <section className="py-16 laptop-padding pt-24 pb-16 px-4 sm:px-6 lg:px-0">
         <div className="laptop-container">
           <div className="gradient-primary rounded-2xl p-8 text-center text-white shadow-xl relative overflow-hidden">
             <div className="absolute inset-0 hero-pattern opacity-10"></div>

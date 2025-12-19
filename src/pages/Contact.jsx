@@ -54,13 +54,13 @@ const Contact = () => {
       </section>
 
       {/* Contact Info Cards */}
-      <section className="py-16 laptop-padding bg-white">
+      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-white">
         <div className="laptop-container">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
             {contactInfo.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl laptop-card-padding text-center hover:shadow-lg transition-all group"
+                className="pt-4 pb-4 px-4 sm:px-3 lg:px-0 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl laptop-card-padding text-center hover:shadow-lg transition-all group"
               >
                 <div className="w-12 h-12 rounded-xl gradient-primary flex items-center justify-center mx-auto mb-4 text-white group-hover:scale-110 transition-transform">
                   <item.icon />
@@ -153,7 +153,7 @@ const Contact = () => {
 
             {/* Right Side - CTA */}
             <div>
-              <div className="gradient-primary rounded-2xl laptop-card-padding shadow-xl text-white h-full flex flex-col justify-center">
+              <div className="pt-4 pb-4 px-4 sm:px-3 lg:px-0 gradient-primary rounded-2xl laptop-card-padding shadow-xl text-white h-full flex flex-col justify-center">
                 <div className="text-center">
                   <div className="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mx-auto mb-4">
                     <PhoneIcon />

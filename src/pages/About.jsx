@@ -17,7 +17,7 @@ const About = () => {
   return (
     <div>
       {/* About Hero */}
-      <section className="pt-24 pb-16 laptop-padding bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-gradient-to-br from-blue-50 via-white to-cyan-50">
         <div className="laptop-container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
@@ -66,7 +66,7 @@ const About = () => {
       </section>
 
       {/* Our Values */}
-      <section className="py-16 laptop-padding bg-white">
+      <section className="py-16 laptop-padding bg-white pt-24 pb-16 px-4 sm:px-6 lg:px-0">
         <div className="laptop-container">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-semibold text-xs uppercase tracking-wider">Nilai-Nilai Kami</span>
@@ -77,7 +77,7 @@ const About = () => {
             {values.map((item, idx) => (
               <div 
                 key={idx}
-                className="flex items-start space-x-3 bg-gradient-to-br from-blue-50 to-cyan-50 laptop-card-padding rounded-xl hover:shadow-lg transition-all"
+                className="flex items-start pt-4 pb-4 px-4 sm:px-3 lg:px-0 space-x-3 bg-gradient-to-br from-blue-50 to-cyan-50 laptop-card-padding rounded-xl hover:shadow-lg transition-all"
               >
                 <div className="flex-shrink-0">
                   <div className="w-10 h-10 rounded-xl gradient-primary flex items-center justify-center text-white">
@@ -95,10 +95,10 @@ const About = () => {
       </section>
 
       {/* Mission Vision */}
-      <section className="py-16 laptop-padding bg-gradient-to-br from-gray-50 to-blue-50">
+      <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-0 laptop-padding bg-gradient-to-br from-gray-50 to-blue-50">
         <div className="laptop-container">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-white rounded-2xl laptop-card-padding shadow-xl">
+            <div className="bg-white pt-4 pb-4 px-4 sm:px-3 lg:px-0 rounded-2xl laptop-card-padding shadow-xl">
               <div className="w-12 h-12 rounded-xl gradient-primary flex items-center justify-center text-white mb-4">
                 <SparklesIcon />
               </div>
@@ -108,7 +108,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="bg-white rounded-2xl laptop-card-padding shadow-xl">
+            <div className="bg-white pt-4 pb-4 px-4 sm:px-3 lg:px-0 rounded-2xl laptop-card-padding shadow-xl">
               <div className="w-12 h-12 rounded-xl gradient-primary flex items-center justify-center text-white mb-4">
                 <TrendingUpIcon />
               </div>
