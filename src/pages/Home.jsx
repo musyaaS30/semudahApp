@@ -108,7 +108,7 @@ const Home = () => {
             {services.map((item, idx) => (
               <div 
                 key={idx}
-                className="service-card pt-4 pb-4 px-4 sm:px-3 lg:px-0 bg-white rounded-xl laptop-card-padding shadow-lg hover:shadow-xl border border-gray-100"
+                className="service-card pt-4 pb-4 px-4 sm:px-3 lg:px-4 bg-white rounded-xl laptop-card-padding shadow-lg hover:shadow-xl border border-gray-100"
               >
                 <div className="w-12 h-12 rounded-xl gradient-primary flex items-center justify-center mb-4 text-white">
                   <item.icon />
@@ -238,7 +238,7 @@ const Home = () => {
             {testimonials.map((item, idx) => (
               <div 
                 key={idx}
-                className="pt-4 pb-4 px-4 sm:px-3 lg:px-0 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl laptop-card-padding shadow-lg hover:shadow-xl transition-all"
+                className="pt-4 pb-4 px-4 sm:px-3 lg:px-4 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl laptop-card-padding shadow-lg hover:shadow-xl transition-all"
               >
                 <div className="flex mb-3">
                   {[...Array(5)].map((_, i) => (

@@ -70,27 +70,40 @@ html {
   opacity: 1;
 }
 
-/* Custom laptop-optimized styles */
+/* Default (tablet & desktop) */
+.laptop-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.laptop-padding {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.laptop-hero-title {
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+.laptop-section-title {
+  font-size: 2rem;
+}
+
+.laptop-card-padding {
+  padding: 1.25rem;
+}
+
+/* Laptop besar */
 @media (min-width: 1024px) {
-  .laptop-container {
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  
-  .laptop-padding {
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
-  }
-  
   .laptop-hero-title {
     font-size: 3.5rem;
-    line-height: 1.1;
   }
-  
+
   .laptop-section-title {
     font-size: 2.5rem;
   }
-  
+
   .laptop-card-padding {
     padding: 1.5rem;
   }

@@ -19,5 +19,18 @@
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.18",
     "vite": "^4.1.0"
-  }
+  },
+  "description": ">>>>>>> origin/main",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musyaaS30/semudahApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/musyaaS30/semudahApp/issues"
+  },
+  "homepage": "https://github.com/musyaaS30/semudahApp#readme"
 }
